@@ -1,0 +1,5 @@
+aws_region          = "us-east-1"
+project_name        = "one-africa-main"
+container_image     = "943812324903.dkr.ecr.us-east-1.amazonaws.com/oa-platform-server-staging:latest"
+container_port      = 3000
+acm_certificate_arn = "arn:aws:acm:us-east-1:943812324903:certificate/3572dc86-a9f0-4cc4-ad26-312357d379d9"
